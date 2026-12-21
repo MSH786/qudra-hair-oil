@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://msh786.github.io/qudra-hair-oil/sitemap.xml

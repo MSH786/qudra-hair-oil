@@ -1,0 +1,8 @@
+:HL["/qudra-hair-oil/_next/static/chunks/2eclcch3n9eau.css","style"]
+:HL["/qudra-hair-oil/_next/static/media/0069d14c43d1997c-s.p.380f-mwhk0aej.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qudra-hair-oil/_next/static/media/42b34334b62e1e5a-s.p.3rqg0w444aekk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qudra-hair-oil/_next/static/media/b83a6b6f7e32c9fb-s.p.0waiv1vizwwb5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qudra-hair-oil/_next/static/chunks/3it0f6z7e4s9j.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"return-policy","h":64,"c":"$Q2"}]]
+0:{"b":"9N-mAA94yxhlmI70KxuHn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

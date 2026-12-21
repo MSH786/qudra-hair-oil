@@ -1,0 +1,8 @@
+.head { display: grid; gap: 8px; margin-bottom: clamp(28px, 4vw, 44px); }
+.center { justify-items: center; text-align: center; }
+.eyebrow { margin: 0; color: var(--gold-d); font-size: 12.5px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+.head h2 { margin: 0; }
+.head p:last-child:not(.eyebrow) { margin: 0; max-width: 36em; color: var(--muted); font-size: 16.5px; }
+.light h2 { color: #fff; }
+.light .eyebrow { color: var(--gold-2); }
+.light p:last-child:not(.eyebrow) { color: #e3d6bf; }

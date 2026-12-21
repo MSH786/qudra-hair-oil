@@ -1,0 +1,14 @@
+/* Qudra print designs: fonts (SIL Open Font License) aur rang */
+@font-face { font-family: "Marcellus"; src: url(fonts/Marcellus-latin.woff2) format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 200 1000; src: url(fonts/NunitoSans-latin.woff2) format("woff2"); }
+@font-face { font-family: "Great Vibes"; src: url(fonts/GreatVibes-latin.woff2) format("woff2"); }
+@font-face { font-family: "Noto Nastaliq Urdu"; src: url(fonts/NotoNastaliqUrdu-arabic.woff2) format("woff2"); }
+:root {
+  --dark: #24180b; --dark-2: #140c04; --gold: #c8963e; --gold-2: #e6bf76; --gold-l: #f6dd96; --gold-d: #a2722a;
+  --cream: #fbf6ec; --cream-2: #f3e3bf; --leaf: #7fae5b; --ink: #1d1913;
+  --serif: "Marcellus", Georgia, serif; --sans: "Nunito Sans", Arial, sans-serif; --ur: "Noto Nastaliq Urdu", serif; --script: "Great Vibes", cursive;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.gold-text { background: linear-gradient(180deg, var(--gold-l), var(--gold) 70%, var(--gold-d)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ur { font-family: var(--ur); direction: rtl; }

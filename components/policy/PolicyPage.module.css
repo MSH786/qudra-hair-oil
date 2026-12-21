@@ -1,0 +1,9 @@
+.main { padding-block: clamp(40px, 6vw, 80px); background: linear-gradient(180deg, var(--cream), #fff 320px); }
+.wrap { max-width: 780px; }
+.crumbs { color: var(--muted); font-size: 14px; }
+.crumbs a { color: var(--gold-d); font-weight: 700; }
+.wrap > p { color: #3d352a; font-size: 17px; }
+.box { display: grid; justify-items: start; gap: 4px; margin: 36px 0 28px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--cream); }
+.box p { color: var(--muted); }
+.others { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.others a { color: var(--primary); font-weight: 800; }

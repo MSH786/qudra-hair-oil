@@ -1,0 +1,13 @@
+.section { background: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 22px; }
+.card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--cream); transition: transform 0.4s var(--ease), box-shadow 0.4s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.card blockquote { margin: 0; padding: 20px 22px 24px; }
+.quote { display: block; height: 30px; color: var(--gold); font: 64px/1 var(--font-head), serif; }
+.card p { color: var(--ink); }
+.card cite { color: var(--gold-d); font-style: normal; font-weight: 800; }
+.invite { display: grid; justify-items: center; gap: 4px; max-width: 640px; margin-inline: auto; padding: 40px 28px; border: 2px dashed var(--gold-2); border-radius: 24px; background: var(--cream); text-align: center; }
+.invite p { max-width: 32em; color: var(--muted); }
+.icon { display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 10px; border-radius: 50%; background: linear-gradient(145deg, var(--gold-2), var(--gold-d)); color: #fff; }
+.icon svg { width: 30px; height: 30px; }

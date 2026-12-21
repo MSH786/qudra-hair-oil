@@ -1,0 +1,14 @@
+.band { position: relative; overflow: hidden; padding-block: clamp(56px, 7vw, 84px); background: linear-gradient(120deg, var(--primary) 0%, var(--primary-2) 60%, #6b4a20 100%); color: #f1e6d2; }
+.band::after { content: ""; position: absolute; right: -120px; top: -160px; width: 460px; aspect-ratio: 1; border-radius: 50%; border: 40px solid rgb(230 191 118 / 0.08); pointer-events: none; }
+.inner { position: relative; display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 40px; }
+.band h2 { color: #fff; }
+.band p { max-width: 32em; color: #e3d6bf; font-size: 17px; }
+.band b { color: var(--gold-2); }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; color: #fff; }
+.badges { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.badges li { display: flex; align-items: center; gap: 12px; padding: 16px; border: 1px solid rgb(230 191 118 / 0.25); border-radius: 16px; background: rgb(255 255 255 / 0.05); color: #fff; font-weight: 800; transition: background 0.3s, transform 0.4s var(--ease); }
+.badges li:hover { background: rgb(255 255 255 / 0.1); transform: translateY(-3px); }
+.badges span { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(145deg, var(--gold-2), var(--gold-d)); }
+.badges svg { width: 24px; height: 24px; }
+@media (max-width: 900px) { .inner { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .badges { grid-template-columns: minmax(0, 1fr); } }

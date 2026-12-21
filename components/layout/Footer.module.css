@@ -1,0 +1,26 @@
+.footer { position: relative; background: var(--dark); color: #d9ccb6; font-size: 15px; }
+.footer::before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, var(--gold-d), var(--gold-2), var(--gold-d)); }
+.grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; padding-block: 64px 44px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.ur { margin: 16px 0 6px; color: var(--gold-2); font-size: 18px; text-align: left; }
+.about p { max-width: 28em; color: #bfb19a; }
+.socials { display: flex; gap: 10px; }
+.socials a { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgb(230 191 118 / 0.35); border-radius: 50%; color: var(--gold-2); transition: background 0.25s, color 0.25s, transform 0.35s var(--spring); }
+.socials a:hover { background: var(--gold); color: #fff; transform: translateY(-3px); }
+.socials svg { width: 18px; height: 18px; }
+.col { display: grid; align-content: start; gap: 11px; }
+.col h3 { margin: 0 0 8px; color: #fff; font-size: 19px; }
+.col a, .col span { width: fit-content; color: #d9ccb6; text-decoration: none; transition: color 0.2s, transform 0.3s var(--ease); }
+.col a:hover { color: var(--gold-2); transform: translateX(4px); }
+.line { display: flex; align-items: center; gap: 10px; }
+.line svg { flex: none; width: 19px; height: 19px; color: var(--gold-2); }
+.col .waBtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 11px 18px; border-radius: 999px; background: var(--wa-2); color: #fff; font-weight: 800; }
+.col .waBtn:hover { color: #fff; background: #189a4a; transform: translateY(-2px); }
+.waBtn svg { width: 20px; height: 20px; }
+.bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 20px 28px; border-top: 1px solid rgb(230 191 118 / 0.18); color: #9d8f78; font-size: 13.5px; }
+.bottom p { margin: 0; }
+@media (max-width: 960px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .grid { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 48px 32px; }
+  .bottom { padding-bottom: 96px; }
+}

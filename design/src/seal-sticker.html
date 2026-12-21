@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qudra seal sticker, 50 mm round (+2 mm bleed)</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  /* 50 mm gol sticker (dabbe/parcel ko seal karne ya dhakkan par). 2 mm bleed = 54 mm page. */
+  @page { size: 54mm 54mm; margin: 0; }
+  body { width: 54mm; height: 54mm; }
+  svg { display: block; width: 54mm; height: 54mm; }
+  text { font-family: var(--sans); }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 54 54">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dd96"/><stop offset=".5" stop-color="#c8963e"/><stop offset="1" stop-color="#8f6420"/></linearGradient>
+    <linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dd96"/><stop offset="1" stop-color="#c8963e"/></linearGradient>
+    <radialGradient id="d" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#3a2712"/><stop offset="1" stop-color="#140c04"/></radialGradient>
+    <path id="top" d="M9.5 27a17.5 17.5 0 0 1 35 0"/>
+    <path id="bot" d="M7.2 27a19.8 19.8 0 0 0 39.6 0"/>
+  </defs>
+  <circle cx="27" cy="27" r="27" fill="url(#g)"/>
+  <circle cx="27" cy="27" r="23.2" fill="url(#d)"/>
+  <circle cx="27" cy="27" r="22.3" fill="none" stroke="#e6bf76" stroke-width=".18" stroke-dasharray=".6 .7"/>
+  <circle cx="27" cy="27" r="14.6" fill="none" stroke="url(#gt)" stroke-width=".35"/>
+  <text font-size="3.1" font-weight="900" letter-spacing=".55" fill="#f6dd96"><textPath href="#top" startOffset="50%" text-anchor="middle">100% HERBAL HAIR OIL</textPath></text>
+  <text font-size="2.6" font-weight="800" letter-spacing=".45" fill="#f3e3bf"><textPath href="#bot" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">· ORIGINAL · SEALED ·</textPath></text>
+  <g transform="translate(27 21.6) scale(.27)">
+    <path d="M0-22C-10-14-10 0 0 5C10 0 10-14 0-22Z" fill="#7fae5b"/>
+    <path d="M0-18V3" stroke="#24180b" stroke-width="1.1"/>
+    <path d="M-2 5C-16 3-21-6-21-12C-12-12-4-7-2 5ZM2 5C16 3 21-6 21-12C12-12 4-7 2 5Z" fill="url(#gt)"/>
+  </g>
+  <text x="27" y="31.2" text-anchor="middle" font-size="6.6" letter-spacing=".5" fill="url(#gt)" style="font-family: var(--serif)">QUDRA</text>
+  <text x="27" y="35.2" text-anchor="middle" font-size="1.9" font-weight="800" letter-spacing=".5" fill="#f3e3bf">AMLA · ROSEMARY · KALONJI</text>
+</svg>
+</body>
+</html>

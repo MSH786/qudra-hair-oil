@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qudra bottle label, 160 x 70 mm (+3 mm bleed)</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  /* Trim size 160 x 70 mm, har taraf 3 mm bleed = 166 x 76 mm page.
+     200 ml amber bottle (qutr ~58 mm) ke gird lapetne ke liye. Printer se size confirm karein. */
+  @page { size: 166mm 76mm; margin: 0; }
+  body { width: 166mm; height: 76mm; }
+  .label { position: relative; width: 166mm; height: 76mm; overflow: hidden; color: var(--cream-2);
+    background: radial-gradient(70mm 50mm at 50% 45%, #3a2712, transparent 70%), linear-gradient(180deg, var(--dark), var(--dark-2)); font-family: var(--sans); }
+  .label::before { content: ""; position: absolute; inset: 0; opacity: .07;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M20 4c4 8 4 16 0 24-4-8-4-16 0-24Z' fill='%23e6bf76'/%3E%3C/svg%3E") 0 0 / 9mm 9mm; }
+  .frame { position: absolute; inset: 5mm; border: .4mm solid var(--gold); border-radius: 2.4mm; }
+  .frame::after { content: ""; position: absolute; inset: .9mm; border: .15mm solid rgb(230 191 118 / .55); border-radius: 1.6mm; }
+  .grid { position: absolute; inset: 7.5mm 8mm; display: grid; grid-template-columns: 45mm .2mm 52mm .2mm 45mm; column-gap: 0; justify-content: space-between; }
+  .rule { background: linear-gradient(180deg, transparent, var(--gold) 15%, var(--gold) 85%, transparent); }
+  .panel { display: flex; flex-direction: column; gap: 1.6mm; padding-inline: 1mm; font-size: 2.05mm; line-height: 1.38; }
+  h2 { color: var(--gold-2); font: 900 2.15mm/1 var(--sans); letter-spacing: .32mm; text-transform: uppercase; }
+  ol { padding-left: 3.2mm; display: grid; gap: .5mm; }
+  b { color: #fff; font-weight: 800; }
+  .ur { font-size: 2.25mm; line-height: 2.05; color: var(--gold-l); text-align: right; }
+  .front { align-items: center; justify-content: center; gap: 0; text-align: center; }
+  .front svg { width: 12mm; height: 9mm; margin-bottom: 1mm; }
+  .brand { font: 12.6mm/0.95 var(--serif); letter-spacing: .7mm; margin-right: -.7mm; }
+  .sub { margin-top: 1.4mm; color: #fff; font: 800 3.15mm/1 var(--sans); letter-spacing: .75mm; margin-right: -.75mm; }
+  .line { width: 34mm; height: .3mm; margin: 2.6mm 0 2.2mm; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+  .herbs { color: #d9c49a; font: 800 2.1mm/1 var(--sans); letter-spacing: .3mm; }
+  .front .ur { margin-top: 1.6mm; font-size: 2.7mm; text-align: center; color: var(--gold-2); }
+  .net { margin-top: 1.4mm; padding: .9mm 4mm; border: .3mm solid var(--gold); border-radius: 5mm; color: #fff; font: 900 2.6mm/1 var(--sans); letter-spacing: .25mm; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: .35mm 1.6mm; margin-top: .3mm; }
+  dt { color: var(--gold-2); font-weight: 800; }
+  dd { color: #fff; border-bottom: .15mm dotted rgb(230 191 118 / .6); min-height: 2.6mm; }
+  .contact { margin-top: auto; padding-top: 1.2mm; border-top: .15mm solid rgb(230 191 118 / .45); color: #fff; font-weight: 800; }
+  .contact span { color: var(--gold-2); }
+</style>
+</head>
+<body>
+<div class="label">
+  <div class="frame"></div>
+  <div class="grid">
+    <!-- Bayen: istemal ka tareeqa -->
+    <section class="panel">
+      <h2>How to use</h2>
+      <ol>
+        <li><b>Warm</b> the bottle in warm water for a minute.</li>
+        <li><b>Apply</b> to the scalp, section by section.</li>
+        <li><b>Massage</b> gently for 5 to 10 minutes.</li>
+        <li><b>Leave</b> 2 hours or overnight, then wash with a mild shampoo.</li>
+      </ol>
+      <p>Use 2 to 3 times a week.</p>
+      <p class="ur" lang="ur">طریقۂ استعمال: تیل کو ہلکا گرم کریں، بالوں کی جڑوں میں لگا کر ۵ سے ۱۰ منٹ مالش کریں۔ ۲ گھنٹے یا رات بھر لگا رہنے دیں، پھر ہلکے شیمپو سے دھو لیں۔</p>
+    </section>
+    <i class="rule"></i>
+    <!-- Beech: samne wala hissa -->
+    <section class="panel front">
+      <svg viewBox="-24 -24 48 32" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dd96"/><stop offset="1" stop-color="#c8963e"/></linearGradient></defs>
+        <path d="M0-22C-10-14-10 0 0 5C10 0 10-14 0-22Z" fill="#7fae5b"/>
+        <path d="M0-18V3" stroke="#24180b" stroke-width="1.1"/>
+        <path d="M-2 5C-16 3-21-6-21-12C-12-12-4-7-2 5ZM2 5C16 3 21-6 21-12C12-12 4-7 2 5Z" fill="url(#g)"/>
+      </svg>
+      <div class="brand gold-text">QUDRA</div>
+      <div class="sub">HERBAL HAIR OIL</div>
+      <i class="line"></i>
+      <div class="herbs">AMLA · ROSEMARY · KALONJI · METHI</div>
+      <p class="ur" lang="ur">قدرت کا تحفہ، آپ کے بالوں کے لیے</p>
+      <div class="net">NET 200 ml</div>
+    </section>
+    <i class="rule"></i>
+    <!-- Dayen: ingredients aur maloomat -->
+    <section class="panel">
+      <h2>Ingredients</h2>
+      <p>Coconut oil, almond oil, amla, rosemary, kalonji (black seed), methi (fenugreek).</p>
+      <h2>Caution</h2>
+      <p>For external use only. Do a patch test before first use. Keep away from eyes and out of reach of children. Store in a cool, dry place.</p>
+      <dl>
+        <dt>Batch no.</dt><dd></dd>
+        <dt>Mfg. date</dt><dd></dd>
+        <dt>Exp. date</dt><dd></dd>
+        <dt>Price</dt><dd>Rs 2,000</dd>
+      </dl>
+      <p class="contact">WhatsApp <span>0315-6055656</span><br>www.qudrahairoil.pk · Made in Pakistan</p>
+    </section>
+  </div>
+</div>
+</body>
+</html>
